@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\ElectricTransportRental\ElectricTransportRental\obj\Debug\ElectricTransportRental.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\ElectricTransportRental\ElectricTransportRental\obj\Debug\ElectricTransportRental.MainForm.resources
+C:\Users\User\source\repos\ElectricTransportRental\ElectricTransportRental\obj\Debug\ElectricTransportRental.PaymentForm.resources
+C:\Users\User\source\repos\ElectricTransportRental\ElectricTransportRental\obj\Debug\ElectricTransportRental.Properties.Resources.resources
+C:\Users\User\source\repos\ElectricTransportRental\ElectricTransportRental\obj\Debug\ElectricTransportRental.RegistrationForm.resources
+C:\Users\User\source\repos\ElectricTransportRental\ElectricTransportRental\obj\Debug\ElectricTransportRental.RentalForm.resources
+C:\Users\User\source\repos\ElectricTransportRental\ElectricTransportRental\obj\Debug\ElectricTransportRental.csproj.GenerateResource.cache
+C:\Users\User\source\repos\ElectricTransportRental\ElectricTransportRental\obj\Debug\ElectricTransportRental.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\ElectricTransportRental\ElectricTransportRental\bin\Debug\ElectricTransportRental.exe.config
+C:\Users\User\source\repos\ElectricTransportRental\ElectricTransportRental\bin\Debug\ElectricTransportRental.exe
+C:\Users\User\source\repos\ElectricTransportRental\ElectricTransportRental\bin\Debug\ElectricTransportRental.pdb
+C:\Users\User\source\repos\ElectricTransportRental\ElectricTransportRental\obj\Debug\ElectricTransportRental.exe
+C:\Users\User\source\repos\ElectricTransportRental\ElectricTransportRental\obj\Debug\ElectricTransportRental.pdb
+C:\Users\User\source\repos\ElectricTransportRental\ElectricTransportRental\obj\Debug\ElectricTransportRental.StartForm.resources
